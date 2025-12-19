@@ -1,0 +1,17 @@
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+bin/
+obj/
+
+appsettings.Development.json
+secrets.json
+.env
+
+Thumbs.db
+desktop.ini
+
+/packages/
+/node_modules/
